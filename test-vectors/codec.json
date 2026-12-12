@@ -1,0 +1,52 @@
+{
+  "version": 2,
+  "valid": [
+    {
+      "kind": "key",
+      "body_hex": "2e6619467cd8e94f6117d871dfd149e6395dd59b4fa09cfff40e4197bbeeb459",
+      "encoded": "5EvYp7UhdefZbqLKBxokeTqctaD4c45GFgC7dFAj2nUR38PwER"
+    },
+    {
+      "kind": "handle",
+      "body_hex": "ef72a29da2a0123b477f806aed112c8a845beb15277371c14ea8f9d787cff0ba",
+      "encoded": "4mCYqcC8S8GTrVbRuDaQT2xpPK5oRATX3Km29isPXbuufiwPfE"
+    },
+    {
+      "kind": "key",
+      "body_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+      "encoded": "4tVMTu4hrMTGeAQpAEzueCYqEESJQgkaH9DVJNnzK1mzKfxiSc"
+    },
+    {
+      "kind": "handle",
+      "body_hex": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "encoded": "4tVMTu4hrMTGeAQpAEzueCYqEESJQgkaH9DVJNnzK1mzCNiNFw"
+    }
+  ],
+  "invalid": [
+    {
+      "kind": "key",
+      "encoded": "5EvYp7UhdefZbqLKBxokeTqct3D4c45GFgC7dFAj2nUR38PwER",
+      "error": "checksum"
+    },
+    {
+      "kind": "key",
+      "encoded": "4mCYqcC8S8GTrVbRuDaQT2xpPK5oRATX3Km29isPXbuufiwPfE",
+      "error": "type"
+    },
+    {
+      "kind": "handle",
+      "encoded": "5EvYp7UhdefZbqLKBxokeTqctaD4c45GFgC7dFAj2nUR38PwER",
+      "error": "type"
+    },
+    {
+      "kind": "key",
+      "encoded": "5EvYp7UhdefZbqLKBxokeTqctaD4c45GFgC7dFAj2nUR38PwE",
+      "error": "checksum-or-length"
+    },
+    {
+      "kind": "key",
+      "encoded": "0OIl",
+      "error": "base58"
+    }
+  ]
+}

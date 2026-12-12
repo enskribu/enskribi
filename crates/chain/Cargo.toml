@@ -1,0 +1,31 @@
+[package]
+name = "chain"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Monero transaction build/sign/hold/broadcast, wallet and daemon RPC (monero-oxide)."
+
+[features]
+default = []
+http = ["dep:monero-simple-request-rpc"]
+
+[dependencies]
+monero-oxide = { workspace = true }
+monero-wallet = { workspace = true }
+monero-daemon-rpc = { version = "=0.2.0", default-features = false, features = ["std"] }
+monero-simple-request-rpc = { workspace = true, optional = true }
+curve25519-dalek = { workspace = true }
+rand_core = { workspace = true }
+zeroize = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+async-trait = { workspace = true }
+hex = { workspace = true }
+tracing = { workspace = true }
+
+[dev-dependencies]
+tokio = { workspace = true }
+serde_json = { workspace = true }
+hex = { workspace = true }

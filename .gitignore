@@ -1,0 +1,33 @@
+/target/
+node_modules/
+*.tsbuildinfo
+
+# wallet state and env files hold spend keys
+*-state.json
+*.json.tmp
+env.sh
+.env
+*.key
+.regtest/
+.stagenet/
+
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
+result
+result-*
+.direnv/
+
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# local agent instructions
+CLAUDE.md
+.claude/
+
+docs/decisions.md
